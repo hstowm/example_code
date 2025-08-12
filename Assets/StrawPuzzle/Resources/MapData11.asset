@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eae62366feb61024099ff294682d6696, type: 3}
+  m_Name: MapData11
+  m_EditorClassIdentifier: 
+  coinReward: 150
+  time: 60
+  difficulty: 1
+  col: 5
+  row: 5
+  cameraZoom: 5
+  padding: 0.5
+  packs:
+  - points:
+    - indexPosition: 21
+      indexColor: 1
+    - indexPosition: 20
+      indexColor: 2
+    - indexPosition: 15
+      indexColor: 3
+  - points:
+    - indexPosition: 16
+      indexColor: 4
+    - indexPosition: 17
+      indexColor: 1
+    - indexPosition: 18
+      indexColor: 5
+  - points:
+    - indexPosition: 23
+      indexColor: 4
+    - indexPosition: 24
+      indexColor: 2
+    - indexPosition: 19
+      indexColor: 6
+  - points:
+    - indexPosition: 6
+      indexColor: 3
+    - indexPosition: 7
+      indexColor: 5
+    - indexPosition: 8
+      indexColor: 6

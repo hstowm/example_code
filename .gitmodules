@@ -1,0 +1,3 @@
+[submodule "Assets/DOTween"]
+	path = Assets/DOTween
+	url = https://github.com/maccoop/DOTween.git
